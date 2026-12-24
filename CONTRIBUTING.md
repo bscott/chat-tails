@@ -6,7 +6,7 @@ workflow and repository conventions.
 ## Setup
 
 1. Fork the repository and clone your fork.
-2. Install Go 1.24.2 or later.
+2. Install Go 1.27.5 or later.
 3. Confirm the project builds and its tests pass:
 
    ```bash
